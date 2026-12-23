@@ -1,0 +1,29 @@
+MADE UP, FOR EXECUTION ONLY: invented answers, no number is reported.
+unreadable answers: 0
+unreadable answers: 0
+unreadable answers: 0
+passed - the ten-of-ten rule returns the planted vision tasks
+tasks left out, no usable frequency, time use or wage: 30 of 18796
+passed - industry weights add to one
+passed - with compute too dear, nothing is automated and w = 1
+passed - and industries have the observed employment shares
+passed - the equilibrium converges
+passed - price index equals the numeraire
+passed - industry 236100: the firm module gives the same marginal costs
+passed - industry 311800: the firm module gives the same marginal costs
+passed - industry 4450A1: the firm module gives the same marginal costs
+passed - industry 457100: the firm module gives the same marginal costs
+passed - industry 484000: the firm module gives the same marginal costs
+passed - industry 541500: the firm module gives the same marginal costs
+passed - industry 561700: the firm module gives the same marginal costs
+passed - industry 621100: the firm module gives the same marginal costs
+passed - industry 622100: the firm module gives the same marginal costs
+passed - industry 722500: the firm module gives the same marginal costs
+passed - labor demand equals labor supply
+passed - variable costs add to cbar Y (A9)
+passed - the same equilibrium from a start with more automation
+passed - the calibration gives back the planted adoption rates
+passed - a target that lies inside a jump: the closest rates are returned
+passed - adoption never falls as compute gets cheaper
+passed - wage and output rise along the path, and every year converged
+ALL PASSED

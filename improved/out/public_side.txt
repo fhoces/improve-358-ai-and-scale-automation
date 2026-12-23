@@ -1,0 +1,28 @@
+industries in OEWS May 2023 at 4 digits: 247 (printed 247)
+O*NET 29.1: 18796 task items, 923 occupations (printed 18,939 and 924)
+   release 24.3: 19695 task items, 974 occupations
+   release 25.0: 19735 task items, 974 occupations
+   release 25.1: 19231 task items, 923 occupations
+   release 25.3: 19231 task items, 923 occupations
+   release 26.0: 19259 task items, 923 occupations
+   release 26.1: 19259 task items, 923 occupations
+   release 26.3: 19259 task items, 923 occupations
+   release 27.0: 19265 task items, 923 occupations
+   release 27.1: 19265 task items, 923 occupations
+   release 27.3: 19265 task items, 923 occupations
+   release 28.0: 19281 task items, 923 occupations
+   release 28.1: 19281 task items, 923 occupations
+   release 28.2: 19281 task items, 923 occupations
+   release 28.3: 19281 task items, 923 occupations
+   release 29.0: 18796 task items, 923 occupations
+   release 29.1: 18796 task items, 923 occupations
+   release 29.2: 18796 task items, 923 occupations
+   release 29.3: 18796 task items, 923 occupations
+   release 30.0: 18797 task items, 923 occupations
+   release 30.1: 18796 task items, 923 occupations
+   release 30.2: 18796 task items, 923 occupations
+   release 30.3: 18796 task items, 923 occupations
+industries with firm counts from the BDS: 240; the others: 457200, 482100, 491100, 525100, 999100, 999200, 999300
+share of the wage bill in occupations that have O*NET tasks: median 0.994, lowest 0.828
+occupation cells of the OEWS with no published employment, left out: 2097 of 37917; employment covered by the others: median 0.985, lowest 0.534
+tasks whose occupation has no OEWS wage: 30

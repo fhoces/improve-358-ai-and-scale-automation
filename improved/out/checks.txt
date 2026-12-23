@@ -1,0 +1,17 @@
+Checks of 23 December 2026. "Drawn" values are read off the authors' images.
+
+1. Pareto shape of firm productivity, from public BDS 2022: ours 3.689, printed 3.7 (Table 1). PASSED (rounds to it).
+2. Number of 4-digit industries, OEWS May 2023: ours 247, printed 247. PASSED.
+3. Training cost, Figure 2, tasks with two classes: 14 circles that can be told apart, over the whole range of error tolerance.
+   Median gap 0.35 percent of the drawn log10 cost, largest 1.5 percent. PASSED.
+   336 crosses (2 to 10 classes): all between our lines for 2 and 10 classes, with 0.3 of a decade for reading error. PASSED.
+   Two tasks of Figure A4 with 324 and 151 classes: ours 10^33.1 and 10^25.5, drawn 10^32.7 and 10^25.2. PASSED (1.4 and 1.2 percent of the
+   log). Their error tolerance is that of the star in Figure 2 with the same cost: our pairing.
+4. Figure 1, six panels: median gap at most 0.06 percent of the panel's scale, largest 0.6 percent. PASSED, when the scale of labor productivity
+   (Z) is 1. With the note's own words (average productivity 1) the curves are shifted by 0.24 along the price axis; heights are the same.
+5. Elasticities of Equations 17, 18, 20, 21 and 22 against numerical derivatives; Lemma 1 against numerical minimization. PASSED.
+6. Whole chain on made-up answers (test/RESULT.txt). PASSED, execution only.
+7. O*NET task items and occupations: no release from 24.3 to 30.3 that was checked has 18,939 and 924. MISSED. The nearest have 18,796 and 923.
+   Second check, same day: the equilibrium of six small invented economies solved a second way, by a direct search for each firm's highest profit
+   (test/RESULT_equilibrium.txt). PASSED, execution only. Three errors put into the code on purpose were caught.
+8. Main output, 22.8 percent of firms and 59.5 percent of employment in 2035: NOT COMPUTED. The authors' language-model answers are missing.

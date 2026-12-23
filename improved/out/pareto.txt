@@ -1,0 +1,4 @@
+Equation 40 as written, suppressed cells as zero (used): 3.689 (288 industries, 2790 points); printed 3.7
+only industries with no suppressed cell: 3.635 (228 industries, 2280 points); printed 3.7
+without the first bin, where the share is always 1: 3.777 (288 industries, 2502 points); printed 3.7
+both: 3.715 (228 industries, 2052 points); printed 3.7

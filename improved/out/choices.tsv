@@ -1,0 +1,27 @@
+choice	options	chosen	why	where in the paper
+O*NET release	24.3 to 30.3	29.1	no release checked has the printed 18,939 items and 924 occupations; 29.1 was in force at the first draft (March 2025) and has 18,796 and 923	p. 25
+industries of the size regression	all with suppressed cells as zero; only complete industries; with or without the first bin	all, suppressed as zero, all bins	Equation 40 as written; gives 3.689, printed 3.7; the others give 3.635, 3.777 and 3.715	p. 28
+shape used in the model	printed 3.7; computed 3.689	printed 3.7	the paper's value	Table 1
+firms of an industry	number of firms in the BDS; other	BDS 2022, with 2022 industry codes mapped to 2017 ones; median employees per firm for the 7 industries it lacks (government, post, rail, funds, fuel dealers)	the paper names J_i and gives no source	p. 28, A3
+firm grid	any number of points; cut at some rank	50 points equal in the log of the rank, down to one firm	not stated	none
+industry productivity	printed formula; same with the grid's own mean	same with the grid's own mean	so that employment shares are matched exactly, which is what the formula is for	p. 28, A13
+price index	any	average marginal cost 1	Proposition 5 sets the price index, markup included, to 1; ours differs by the constant markup 4/3, which moves the calibrated log compute price by a constant and no adoption rate	p. 20
+units of labor	workers; dollars	2023 wage bill in dollars, wage 1	labor productivity is per dollar of wage; the unit is absorbed by the calibration of r and B	p. 27
+compute price and shifter	printed -14.9 and -17.0; calibrated again	calibrated again on 0.5 and 2.4 percent	the units behind the printed values are not stated	Table 1
+Z of a task	average productivity; Frechet scale	Frechet scale	the symbol on p. 27 is Z without bars; the authors' Figure 1 is drawn with the scale equal to 1	p. 15, 27
+10 percent rule	varieties weighted by task weight; plain mean over tasks	weighted	Equation 12 defines the automated share with weights; a switch gives the other	p. 33
+first year of the price fall	2023 to 2024	2024	2023 is the calibration year	p. 30
+yearly fall	26.4 percent; log change -0.31	26.4 percent (log -0.307)	the first is the less rounded	p. 30
+start of the firm's fixed point	no automation; full automation	no automation	not stated. With small tasks both give the same solution. When one automatable task is a tenth of the work or more, the printed conditions can hold at two points, and this start keeps the one with less automation even when the other pays more (test/test_equilibrium_twice.py). b4_run.py solves 2023 and 2035 from both ends and warns	p. 8-9
+data size in the training cost	raw images; effective size with epochs	raw, as in Equation 36	the number of epochs is not printed; Figure 2 agrees with the raw size	p. 22, A14
+fewer than two classes	keep; raise to two	raise to two	the experiment starts at two classes	p. 24
+occupation codes	see COMBINED in b2_weights.py	the OEWS combinations; equal split between O*NET occupations of one code	not stated	A17
+occupations with no O*NET task	drop; impute	drop and rescale to one	"normalize" on p. A17	A17
+top-coded wages	239,200 dollars; drop	239,200	the file's own top code for May 2023	none
+task and occupation in the prompt	before the question; after	occupation title and task before the question	the paper prints the prompts without them	A15
+scale in Figure 1, panel B	any	output over productivity = 1	not in the note; the curves then coincide	p. 18
+size of an industry	employment; wage bill	employment (headcount) of the OEWS	the paper matches employment shares; labor inside the model is in dollars, so the wage bill would be the other reading	p. 28
+occupation cells with no published employment	leave out; impute	leave out	the OEWS hides them; out/public_side.txt counts them and the employment they cover	none
+firm counts hidden in the BDS	count as zero; impute	count as zero	121 of 2,880 industry-by-size cells; out/firms_by_industry.csv marks the industries	none
+limits on the error tolerance	none; bounds	0.000001 to 0.999	the logarithm needs a value above 0	none
+unreadable answers of the language model	ask again; average the others	average the others; a vision task needs ten readable answers	not stated	p. 26

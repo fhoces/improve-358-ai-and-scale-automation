@@ -1,0 +1,2 @@
+calls: 187,960 to classify, 26,360 for 659 vision tasks, 362,740 for the others, 577,060 in all; about 100 million tokens sent (4 characters each)
+If a task leaves at its first answer below one half (one such answer already excludes it), the first stage falls to about 19,000 calls plus nine per remaining task.

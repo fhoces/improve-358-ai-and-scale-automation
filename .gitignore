@@ -1,0 +1,12 @@
+__pycache__/
+*.pdf
+*.zip
+improved/inputs/*
+!improved/inputs/SOURCES.tsv
+improved/out/tasks.csv
+improved/out/wagebill.csv
+improved/out/industries.csv
+improved/out/firms_by_industry.csv
+improved/out/figure5.csv
+improved/out/vision.csv
+*.jsonl

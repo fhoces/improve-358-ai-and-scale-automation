@@ -1,0 +1,27 @@
+MADE UP, FOR EXECUTION ONLY: invented economies, no number is reported.
+passed - economy 1: the second calculation finds an equilibrium
+passed - economy 1: same wage, output and industry price levels
+passed - economy 1: same share of automated varieties in every firm
+passed - economy 1: same adoption rates, by firms and by employment
+passed - economy 2: the second calculation finds an equilibrium
+passed - economy 2: same wage, output and industry price levels
+passed - economy 2: same share of automated varieties in every firm
+passed - economy 2: same adoption rates, by firms and by employment
+passed - economy 3: the second calculation finds an equilibrium
+passed - economy 3: same wage, output and industry price levels
+passed - economy 3: same share of automated varieties in every firm
+passed - economy 3: same adoption rates, by firms and by employment
+passed - economy 4: the second calculation finds an equilibrium
+passed - economy 4: same wage, output and industry price levels
+passed - economy 4: same share of automated varieties in every firm
+passed - economy 4: same adoption rates, by firms and by employment
+passed - economy 5: the second calculation finds an equilibrium
+passed - economy 5: same wage, output and industry price levels
+passed - economy 5: same share of automated varieties in every firm
+passed - economy 5: same adoption rates, by firms and by employment
+passed - economy 6: the second calculation finds an equilibrium
+passed - economy 6: same wage, output and industry price levels
+passed - economy 6: same share of automated varieties in every firm
+passed - economy 6: same adoption rates, by firms and by employment
+passed - some firms are partly automated, so the test bites
+ALL PASSED

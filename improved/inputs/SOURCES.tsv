@@ -1,0 +1,33 @@
+file	address	date	sha256
+inputs/bds2022_vcn4_fz.csv	https://www2.census.gov/programs-surveys/bds/tables/time-series/2022/bds2022_vcn4_fz.csv	2026-12-23	1c29b77fe8b582691954a525501927c036d3accf55c8130228b0b4fc7f2dc1eb
+inputs/oesm23in4.zip	https://www.bls.gov/oes/special-requests/oesm23in4.zip (refuses scripts, 403; copy downloaded earlier by the project lead in a browser)	before 2026-12-23	2da9b5426eba1a3a58aa9eab26accbd3b81c3b48b1a6084dd1a0b73c60a49c06
+inputs/onet/ts_24_3.txt	https://www.onetcenter.org/dl_files/database/db_24_3_text/Task%20Statements.txt	2026-12-23	96af94daee2f085f63320c0a0baea74f19719f3f474c7687ed206f70738d69ca
+inputs/onet/ts_25_0.txt	https://www.onetcenter.org/dl_files/database/db_25_0_text/Task%20Statements.txt	2026-12-23	7977628c43b8d2edde96cc16fb4a97204125fa10c3e9b7519882ad40ddac4495
+inputs/onet/ts_25_1.txt	https://www.onetcenter.org/dl_files/database/db_25_1_text/Task%20Statements.txt	2026-12-23	ec5fa3dec99c2205310450ae42b224a390cbbaa8e4ab8dc9306359ebefc3c2b6
+inputs/onet/ts_25_3.txt	https://www.onetcenter.org/dl_files/database/db_25_3_text/Task%20Statements.txt	2026-12-23	ec5fa3dec99c2205310450ae42b224a390cbbaa8e4ab8dc9306359ebefc3c2b6
+inputs/onet/ts_26_0.txt	https://www.onetcenter.org/dl_files/database/db_26_0_text/Task%20Statements.txt	2026-12-23	a18b35dc402850ba83013087a94d198eb22a2cf3bdac4dc2d38058274c9fe72d
+inputs/onet/ts_26_1.txt	https://www.onetcenter.org/dl_files/database/db_26_1_text/Task%20Statements.txt	2026-12-23	a18b35dc402850ba83013087a94d198eb22a2cf3bdac4dc2d38058274c9fe72d
+inputs/onet/ts_26_3.txt	https://www.onetcenter.org/dl_files/database/db_26_3_text/Task%20Statements.txt	2026-12-23	a18b35dc402850ba83013087a94d198eb22a2cf3bdac4dc2d38058274c9fe72d
+inputs/onet/ts_27_0.txt	https://www.onetcenter.org/dl_files/database/db_27_0_text/Task%20Statements.txt	2026-12-23	2f64d2f0cd978d23afc7ab265debd76d334b6b75feec83d78434e30d4fac9678
+inputs/onet/ts_27_1.txt	https://www.onetcenter.org/dl_files/database/db_27_1_text/Task%20Statements.txt	2026-12-23	2f64d2f0cd978d23afc7ab265debd76d334b6b75feec83d78434e30d4fac9678
+inputs/onet/ts_27_3.txt	https://www.onetcenter.org/dl_files/database/db_27_3_text/Task%20Statements.txt	2026-12-23	2f64d2f0cd978d23afc7ab265debd76d334b6b75feec83d78434e30d4fac9678
+inputs/onet/ts_28_0.txt	https://www.onetcenter.org/dl_files/database/db_28_0_text/Task%20Statements.txt	2026-12-23	b39a90c22619cbb09ce30bfd645f5d05c990c65831909d6cc0a1d0147814a261
+inputs/onet/ts_28_1.txt	https://www.onetcenter.org/dl_files/database/db_28_1_text/Task%20Statements.txt	2026-12-23	b05890d1aaad492dd29f14a06f48393b701c162a2eb3578813da693d0766e007
+inputs/onet/ts_28_2.txt	https://www.onetcenter.org/dl_files/database/db_28_2_text/Task%20Statements.txt	2026-12-23	b05890d1aaad492dd29f14a06f48393b701c162a2eb3578813da693d0766e007
+inputs/onet/ts_28_3.txt	https://www.onetcenter.org/dl_files/database/db_28_3_text/Task%20Statements.txt	2026-12-23	e47fe1ebc89899b6a60bffb1bb75a56ab6e55e6d397eb5b71aa1a5bc6346c314
+inputs/onet/ts_29_0.txt	https://www.onetcenter.org/dl_files/database/db_29_0_text/Task%20Statements.txt	2026-12-23	fecdcda81a4b8a28e750a6c75ed8bf2d0a9b71186e5be37eec8dc6cef7985d1a
+inputs/onet/ts_29_1.txt	https://www.onetcenter.org/dl_files/database/db_29_1_text/Task%20Statements.txt	2026-12-23	fecdcda81a4b8a28e750a6c75ed8bf2d0a9b71186e5be37eec8dc6cef7985d1a
+inputs/onet/ts_29_2.txt	https://www.onetcenter.org/dl_files/database/db_29_2_text/Task%20Statements.txt	2026-12-23	fecdcda81a4b8a28e750a6c75ed8bf2d0a9b71186e5be37eec8dc6cef7985d1a
+inputs/onet/ts_29_3.txt	https://www.onetcenter.org/dl_files/database/db_29_3_text/Task%20Statements.txt	2026-12-23	fecdcda81a4b8a28e750a6c75ed8bf2d0a9b71186e5be37eec8dc6cef7985d1a
+inputs/onet/ts_30_0.txt	https://www.onetcenter.org/dl_files/database/db_30_0_text/Task%20Statements.txt	2026-12-23	663d8e7f0d85515160a9ce43a76a50b6932c9f4173d12e408348f8246d3c8cad
+inputs/onet/ts_30_1.txt	https://www.onetcenter.org/dl_files/database/db_30_1_text/Task%20Statements.txt	2026-12-23	093fae042127cddb2913f78e54c62a7ef6b7a82578d6ea1b60f928f6893470a7
+inputs/onet/ts_30_2.txt	https://www.onetcenter.org/dl_files/database/db_30_2_text/Task%20Statements.txt	2026-12-23	093fae042127cddb2913f78e54c62a7ef6b7a82578d6ea1b60f928f6893470a7
+inputs/onet/ts_30_3.txt	https://www.onetcenter.org/dl_files/database/db_30_3_text/Task%20Statements.txt	2026-12-23	093fae042127cddb2913f78e54c62a7ef6b7a82578d6ea1b60f928f6893470a7
+inputs/onet/occupations_29_1.txt	https://www.onetcenter.org/dl_files/database/db_29_1_text/Occupation%20Data.txt	2026-12-23	63e6029d3d30ff5c7cf39b5304a733b77a409e01c65ae7095fe92f6d18d74a66
+inputs/fig18_0.png	image inside the authors' PDF (draft of 13 July 2026), page 18, number 0 on the page	2026-12-23	2ac515e4bb217df099d734c7ab85c19661f4eae3bddf2b6e1fd24f7d3ab3da1f
+inputs/fig18_1.png	image inside the authors' PDF (draft of 13 July 2026), page 18, number 1 on the page	2026-12-23	1f69effcd2cbef9e0b2078409281470283f61e0f8c9b0d4dd2b1f949e7317985
+inputs/fig18_2.png	image inside the authors' PDF (draft of 13 July 2026), page 18, number 2 on the page	2026-12-23	cadc45e8522e376426db1416e99a640a1055b9e2f7520b5f0c8269b08a080dac
+inputs/fig18_3.png	image inside the authors' PDF (draft of 13 July 2026), page 18, number 3 on the page	2026-12-23	f784626a9fa18b09f3246672afdb5819dc2e53413109e0d2979005aeed3530ea
+inputs/fig18_4.png	image inside the authors' PDF (draft of 13 July 2026), page 18, number 4 on the page	2026-12-23	3d4f38474f23779b6a676ace26e49d49cf8155f517c8e10183cb86b659afa6fe
+inputs/fig18_5.png	image inside the authors' PDF (draft of 13 July 2026), page 18, number 5 on the page	2026-12-23	8a1168958df834b5970701df044710322f515b681816f5e40eb241797fe89464
+inputs/fig31_0.png	image inside the authors' PDF (draft of 13 July 2026), page 31, number 0 on the page	2026-12-23	91c5d61076a3b2da4f37c0e7df61cb90bad10266f0e6dcbe4be454213a73840d

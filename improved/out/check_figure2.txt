@@ -1,0 +1,25 @@
+Figure 2, tasks with two classes (blue circles)
+  circles read: 14; error tolerance from 0.0021 to 0.233
+  log10 of the training cost, ours minus drawn: median -0.005, median size 0.040, largest 0.193
+  in percent of the drawn log10 cost: median 0.35%, largest 1.50%
+    error 0.0021: ours 10^12.98, drawn 10^13.03
+    error 0.0025: ours 10^12.72, drawn 10^12.91
+    error 0.0057: ours 10^11.58, drawn 10^11.56
+    error 0.0064: ours 10^11.42, drawn 10^11.50
+    error 0.0078: ours 10^11.14, drawn 10^11.12
+    error 0.0093: ours 10^10.91, drawn 10^10.88
+    error 0.0107: ours 10^10.72, drawn 10^10.82
+    error 0.0107: ours 10^10.72, drawn 10^10.71
+    error 0.0153: ours 10^10.23, drawn 10^10.25
+    error 0.0166: ours 10^10.12, drawn 10^10.11
+    error 0.0180: ours 10^10.01, drawn 10^10.15
+    error 0.0185: ours 10^9.97, drawn 10^9.94
+    error 0.0192: ours 10^9.92, drawn 10^10.03
+    error 0.2332: ours 10^6.73, drawn 10^6.68
+  slope in logs: ours -3.067, drawn -3.132
+Figure 2, tasks with 2 to 10 classes (orange crosses)
+  crosses read: 336 (hidden ones are missed)
+  between our lines for 2 and 10 classes, with 0.3 of a decade of reading error: 100.0%
+Figure A4, Postal Service Mail Carriers, sort mail: 324 classes, error 0.01: ours 10^33.1, drawn 10^32.7
+Figure A4, Postal Service Clerks, sort mail: 151 classes, error 0.0185: ours 10^25.5, drawn 10^25.2
+For the record, tasks printed on p. 27: 1,520 classes at 20.5% error, ours 10^18.9; 9 classes at 0.1%, ours 10^20.4

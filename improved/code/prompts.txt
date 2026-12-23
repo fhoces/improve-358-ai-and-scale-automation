@@ -1,0 +1,23 @@
+The text of the seven prompts is the authors' (Appendix B.3 of the paper) and is not copied in this repository.
+Paste each one below its line in brackets, in place of the line that starts with PASTE.
+
+[classify]
+PASTE HERE the classification prompt of page A15, with {types} where the paper prints the list of automation types in brackets
+
+[vision freq]
+PASTE HERE the prompt "Task Frequency" for vision tasks, pages A15 and A16
+
+[vision time]
+PASTE HERE the time-use prompt for vision tasks, page A16
+
+[vision error]
+PASTE HERE the error prompt for vision tasks, page A16
+
+[vision classes]
+PASTE HERE the complexity prompt for vision tasks, page A16
+
+[other freq]
+PASTE HERE the frequency prompt for the other tasks, page A16
+
+[other time]
+PASTE HERE the time-use prompt for the other tasks, page A16

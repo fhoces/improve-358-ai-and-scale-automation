@@ -1,0 +1,36 @@
+
+Figure 1 panel A, no fixed costs. Reading: note: average labor productivity = 1
+  share: 1177 points; gap in percent of 0.04: median 0.03%, 95th percentile 0.53%, largest 0.95%
+  sigma: 1261 points; gap in percent of 25: median 0.02%, 95th percentile 0.55%, largest 1.58%
+  cost: 647 points; gap in percent of 0.005542: median 0.77%, 95th percentile 1.83%, largest 3.37%
+  peak of the cost share: ours 0.00532 at log price -0.50; drawn 0.00531 at -0.73
+  peak of the cost share: ours 0.00543 at log price -10.49; drawn 0.00542 at -10.74
+  peak of the cost share: ours 0.00549 at log price -20.49; drawn 0.00547 at -20.74
+  peak of the cost share: ours 0.00554 at log price -30.49; drawn 0.00553 at -30.73
+
+Figure 1 panel A, no fixed costs. Reading: scale: Frechet scale Z = 1
+  share: 1177 points; gap in percent of 0.04: median 0.02%, 95th percentile 0.04%, largest 0.21%
+  sigma: 1261 points; gap in percent of 25: median 0.01%, 95th percentile 0.03%, largest 0.34%
+  cost: 647 points; gap in percent of 0.005542: median 0.05%, 95th percentile 0.28%, largest 0.58%
+  peak of the cost share: ours 0.00532 at log price -0.74; drawn 0.00531 at -0.73
+  peak of the cost share: ours 0.00543 at log price -10.73; drawn 0.00542 at -10.74
+  peak of the cost share: ours 0.00549 at log price -20.73; drawn 0.00547 at -20.74
+  peak of the cost share: ours 0.00554 at log price -30.73; drawn 0.00553 at -30.73
+
+Figure 1 panel B, no marginal costs. Reading: note: average labor productivity = 1
+  share: 1584 points; gap in percent of 0.04: median 0.02%, 95th percentile 0.45%, largest 2.07%
+  sigma: 1549 points; gap in percent of 25: median 0.00%, 95th percentile 0.38%, largest 13.40%
+  cost: 703 points; gap in percent of 0.01092: median 0.20%, 95th percentile 1.03%, largest 5.96%
+  peak of the cost share: ours 0.01059 at log price -4.17; drawn 0.01055 at -4.46
+  peak of the cost share: ours 0.01070 at log price -14.18; drawn 0.01066 at -14.46
+  peak of the cost share: ours 0.01081 at log price -24.19; drawn 0.01076 at -24.45
+  peak of the cost share: ours 0.01092 at log price -34.20; drawn 0.01088 at -34.45
+
+Figure 1 panel B, no marginal costs. Reading: scale: Frechet scale Z = 1
+  share: 1584 points; gap in percent of 0.04: median 0.02%, 95th percentile 0.06%, largest 0.27%
+  sigma: 1549 points; gap in percent of 25: median 0.00%, 95th percentile 0.03%, largest 0.15%
+  cost: 703 points; gap in percent of 0.01092: median 0.06%, 95th percentile 0.20%, largest 0.51%
+  peak of the cost share: ours 0.01059 at log price -4.41; drawn 0.01055 at -4.46
+  peak of the cost share: ours 0.01070 at log price -14.42; drawn 0.01066 at -14.46
+  peak of the cost share: ours 0.01081 at log price -24.43; drawn 0.01076 at -24.45
+  peak of the cost share: ours 0.01092 at log price -34.44; drawn 0.01088 at -34.45
