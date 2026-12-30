@@ -7,14 +7,14 @@
 | Study | AI, Scale, and Task-Based Theories of Automation (in the census under its earlier title, AI and Scale: A Quantitative Task-Based Theory of Automation) |
 | Authors | Danial Lashkari, Wensu Li, Christina Qiu and Neil Thompson, 2026 |
 | Version used | draft of 13 July 2026, https://sites.google.com/view/danial-lashkari/llqt |
-| Census score before | 3 of 7: method described, code and data not published |
-| Census score after | 4 of 7: code now exists, and it does not reach the main result; mark "our code" |
+| Census score before | 2 of 6: method described, code and data not published |
+| Census score after | 3 of 6: code now exists, and it does not reach the main result; mark "our code" |
 | Date | 23 December 2026 |
 | Done by | Claude Opus 5.6, under the census project's improvement protocol |
 | Cost | 6.80 dollars at API list prices: 3.70 for the searches, the code and its checks and 3.10 for the second check and this repository |
 
 ## 1. Summary
-The paper prints every equation and every parameter, but the authors published no code and not the answers that GPT-5 gave them about each work task. This adds Python code for the whole chain, and checks on public data and on the authors' figures for each part that does not need those answers. The score of 4 means that code exists and that the main result, automation in 23 percent of firms with 60 percent of employment by 2035, still cannot be computed.
+The paper prints every equation and every parameter, but the authors published no code and not the answers that GPT-5 gave them about each work task. This adds Python code for the whole chain, and checks on public data and on the authors' figures for each part that does not need those answers. The score of 3 means that code exists and that the main result, automation in 23 percent of firms with 60 percent of employment by 2035, still cannot be computed.
 
 ## 2. What the authors published
 The paper and slides. Searched on 23 December 2026: DataCite (Harvard Dataverse, openICPSR, Zenodo, Dryad), no candidate; GitHub, repositories, accounts by the authors' names and the MIT FutureTech organisation, nothing for this paper; Zenodo, nothing relevant; Hugging Face, nothing; the author's page of the paper, links to the paper and slides only. openICPSR's own search and Harvard Dataverse's did not answer the script. OSF refuses scripts and was not asked again; a search of 18 November 2026 found nothing there.
